@@ -190,7 +190,7 @@ main {
     min-height: 270px;
     padding: 34px 40px;
     border: 1px solid var(--line);
-    background: linear-gradient(90deg,#090c10f2 0,#090c10d0 34%,#090c1040 66%,#090c1000),var(--hero) center/cover
+    background: linear-gradient(90deg,#090c10f2 0,#090c10d0 34%,#090c1040 66%,#090c1000),var(--hero) center var(--hy,50%)/cover
 }
 
 .crest {
@@ -243,7 +243,8 @@ main {
     display: grid;
     grid-template-columns: repeat(auto-fill,minmax(330px,1fr));
     gap: 14px;
-    margin-top: 14px
+    margin-top: 14px;
+    grid-auto-flow: dense
 }
 
 .card {
@@ -342,54 +343,6 @@ main {
     color: var(--mut);
     border-top: 1px solid var(--line);
     font-size: .85rem
-}
-
-@media(max-width:860px) {
-    .shell {
-        grid-template-columns: 1fr
-    }
-
-    .side {
-        min-height: 0;
-        border: 0;
-        border-bottom: 1px solid var(--line)
-    }
-
-    .top {
-        flex-wrap: wrap;
-        height: auto;
-        padding: 8px 14px;
-        gap: 10px
-    }
-
-    .tn {
-        order: 3;
-        width: 100%;
-        overflow-x: auto;
-        height: 44px
-    }
-
-    .srch input {
-        width: 150px
-    }
-
-    .hero {
-        padding: 24px 20px;
-        flex-direction: column;
-        align-items: flex-start
-    }
-
-    .grid {
-        grid-template-columns: 1fr
-    }
-}
-
-.hero {
-    background: linear-gradient(90deg,#090c10f2 0,#090c10d0 34%,#090c1040 66%,#090c1000),var(--hero) center var(--hy,50%)/cover
-}
-
-.grid {
-    grid-auto-flow: dense
 }
 
 .card table {
@@ -541,12 +494,6 @@ main {
     border-color: #6b3037
 }
 
-@media(max-width:860px) {
-    .split, .two {
-        grid-template-columns: 1fr
-    }
-}
-
 .card a {
     color: var(--gold)
 }
@@ -611,3 +558,89 @@ main {
         font-size: .8rem;
         color: var(--mut)
     }
+
+.dz {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+    gap: 16px
+}
+
+    .dz figure {
+        margin: 0
+    }
+
+    .dz img {
+        aspect-ratio: 4/3;
+        object-fit: cover
+    }
+
+    .dz h3 {
+        margin: 10px 0 4px
+    }
+
+    .dz p {
+        font-size: .9rem
+    }
+
+.ld img {
+    aspect-ratio: 1
+}
+
+.lt {
+    margin-top: 10px;
+    font-size: .74rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold)
+}
+
+.ep {
+    margin: 0 0 6px;
+    font-style: italic;
+    color: var(--gold2);
+    font-size: .9rem
+}
+
+@media(max-width:860px) {
+    .shell {
+        grid-template-columns: 1fr
+    }
+
+    .side {
+        min-height: 0;
+        border: 0;
+        border-bottom: 1px solid var(--line)
+    }
+
+    .top {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 8px 14px;
+        gap: 10px
+    }
+
+    .tn {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        height: 44px
+    }
+
+    .srch input {
+        width: 150px
+    }
+
+    .hero {
+        padding: 24px 20px;
+        flex-direction: column;
+        align-items: flex-start
+    }
+
+    .grid {
+        grid-template-columns: 1fr
+    }
+
+    .split, .two {
+        grid-template-columns: 1fr
+    }
+}
