@@ -644,3 +644,72 @@ main {
         grid-template-columns: 1fr
     }
 }
+
+.top .upd {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 14px;
+    margin-right: -14px;
+    color: var(--gold);
+    text-decoration: none;
+    font-family: Cinzel,Georgia,serif;
+    font-size: .92rem;
+    border-bottom: 3px solid transparent
+}
+
+    .top .upd:hover {
+        color: #fff
+    }
+
+    .top .upd.on {
+        background: #05070a;
+        color: var(--gold2);
+        border-bottom-color: var(--gold)
+    }
+
+.card p.b b {
+    color: var(--gold2);
+    font-weight: 500
+}
+
+.ld img {
+    aspect-ratio: auto;
+    object-position: 50% 10%
+}
+
+.dd {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px
+}
+
+    .dd figure {
+        display: grid;
+        grid-template-columns: 116px 1fr;
+        gap: 12px;
+        align-items: start;
+        margin: 0
+    }
+
+.card .dd img {
+    width: 116px;
+    height: 116px;
+    aspect-ratio: 1;
+    object-fit: cover
+}
+
+.dd h3 {
+    margin: 0 0 4px
+}
+
+.dd p {
+    margin: 0;
+    font-size: .88rem
+}
+
+@media(max-width:860px) {
+    .dd {
+        grid-template-columns: 1fr
+    }
+}
