@@ -708,6 +708,173 @@ main {
     font-size: .88rem
 }
 
+.updates-page .side {
+    position: sticky;
+    top: 54px;
+    align-self: start;
+    height: calc(100vh - 54px)
+}
+
+.updates-page .side nav a {
+    transition: color .2s, background .2s, border-color .2s
+}
+
+.updates-page .hero {
+    min-height: 300px;
+    background: linear-gradient(90deg,#090c10f5 0,#090c10d9 42%,#090c1060 72%,#090c1020),var(--hero) center var(--hy,50%)/cover;
+    box-shadow: inset 0 0 80px #090c1066
+}
+
+.updates-eyebrow {
+    margin: 0 0 8px;
+    color: var(--gold2);
+    font-size: .76rem;
+    letter-spacing: .16em;
+    text-transform: uppercase
+}
+
+.updates-intro {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 16px 0 20px;
+    padding: 12px 18px;
+    border: 1px solid #3b3220;
+    background: linear-gradient(100deg,#19150f,#10151b 70%);
+    color: #e3dac2
+}
+
+.updates-intro p {
+    margin: 0
+}
+
+.updates-spark {
+    color: var(--gold);
+    font-size: 1.25rem
+}
+
+.updates-list {
+    position: relative;
+    display: block;
+    margin: 0 0 0 12px;
+    padding-left: 28px;
+    border-left: 1px solid #554323
+}
+
+.update-card {
+    position: relative;
+    margin: 0 0 16px;
+    padding: 22px 26px;
+    background: linear-gradient(130deg,#141a21,#10151b 65%);
+    border-color: #3b3220;
+    transition: border-color .2s, transform .2s, box-shadow .2s
+}
+
+.update-card::before {
+    position: absolute;
+    top: 31px;
+    left: -36px;
+    width: 14px;
+    height: 14px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    background: var(--bg);
+    content: ""
+}
+
+.update-card:hover {
+    transform: translateY(-2px);
+    border-color: #92733b;
+    box-shadow: 0 10px 28px #0005
+}
+
+.update-card h2 {
+    margin-bottom: 14px;
+    font-size: 1.25rem
+}
+
+.update-date {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    margin-bottom: 12px;
+    color: var(--gold2);
+    font-family: Cinzel,Georgia,serif;
+    font-size: .9rem
+}
+
+.update-month {
+    color: var(--mut);
+    font-family: Georgia,'Times New Roman',serif;
+    font-size: .76rem;
+    letter-spacing: .12em;
+    text-transform: uppercase
+}
+
+.update-latest-label,
+.update-archive-label {
+    padding: 2px 9px;
+    border: 1px solid #8a6c32;
+    border-radius: 20px;
+    color: var(--gold2);
+    font-family: Georgia,'Times New Roman',serif;
+    font-size: .72rem;
+    letter-spacing: .05em;
+    text-transform: uppercase
+}
+
+.update-archive-label {
+    border-color: #45413a;
+    color: var(--mut)
+}
+
+.update-latest {
+    border-color: #765d2f;
+    background: linear-gradient(120deg,#211b10,#12171d 70%)
+}
+
+.update-latest::before {
+    background: var(--gold);
+    box-shadow: 0 0 14px #d6ad5a88
+}
+
+.update-archive {
+    background: #10151b
+}
+
+@media(max-width:860px) {
+    .updates-page .side {
+        position: static;
+        height: auto
+    }
+
+    .updates-page .side nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px
+    }
+
+    .updates-page .side nav a {
+        padding: 6px 12px;
+        border: 1px solid var(--line);
+        border-radius: 20px
+    }
+
+    .updates-list {
+        margin-left: 5px;
+        padding-left: 22px
+    }
+
+    .update-card::before {
+        left: -30px
+    }
+
+    .update-card {
+        padding: 18px
+    }
+}
+
 @media(max-width:860px) {
     .dd {
         grid-template-columns: 1fr
